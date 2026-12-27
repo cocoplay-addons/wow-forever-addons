@@ -12,7 +12,7 @@ Two free addons for **World of Warcraft: Forever** (1.60.1). Both work in Englis
 | Addon | What it does | GitHub | CurseForge |
 | --- | --- | --- | --- |
 | **Coco Meal** | One button to eat, drink and conjure food and water | [CocoMeal.zip](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoMeal.zip) | [Coco Meal](https://www.curseforge.com/wow/addons/coco-meal) |
-| **Coco Quest** | Shows which quests lead to a dungeon before you accept them | [CocoQuest.zip](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoQuest.zip) | [Coco Quest](https://www.curseforge.com/wow/addons/coco-quest) |
+| **Coco Quest** | Shows which quests lead to a dungeon, and what your quest items are for | [CocoQuest.zip](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoQuest.zip) | [Coco Quest](https://www.curseforge.com/wow/addons/coco-quest) |
 
 ## Coco Meal
 
@@ -20,6 +20,7 @@ Keeps one macro up to date with the food and water in your bags, so you never ha
 
 - Eats and drinks the best food and water you have, with one button.
 - Mages: conjures water and food when you run low. You choose when to start and how many to make.
+- Pressing the button quickly does not conjure extra (out of combat).
 - Eats buff food when Well Fed is missing or about to end. You can pick which food to use, or turn this off.
 - Hold Alt or right-click the button to drink water only.
 - Other classes can use it too, with store-bought food and water.
@@ -38,6 +39,12 @@ Adds a small tag to quests in NPC quest lists and in the quest window.
 
 Hover a quest to see the whole quest line, with minimum and recommended levels. It works without any other addon.
 
+Hover an item in your bags to see what it is for:
+
+- Which quests use it, how many you need, and who gives and takes the quest.
+- Where to use keys and tools.
+- Quest items you are done with say "Used up", and books for the library say "Library book".
+
 Settings: `ESC > Options > AddOns > Coco Quest`, or type `/cocoquest config`.
 
 Some step counts may be wrong. If you find a mistake, please [open an issue](https://github.com/cocoplay-addons/wow-forever-addons/issues).
@@ -55,7 +62,7 @@ Some step counts may be wrong. If you find a mistake, please [open an issue](htt
 와우 포에버에서 쓰는 애드온 두 개예요. 직접 쓰려고 만들었고, 계속 다듬고 있어요.
 
 - [코코 밀 (CocoMeal.zip)](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoMeal.zip): 버튼 하나로 물빵을 만들고 먹고 마셔요.
-- [코코 퀘스트 (CocoQuest.zip)](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoQuest.zip): 던전으로 이어지는 퀘스트와 단계, 레벨을 미리 알려 줘요.
+- [코코 퀘스트 (CocoQuest.zip)](https://github.com/cocoplay-addons/wow-forever-addons/releases/latest/download/CocoQuest.zip): 던전으로 이어지는 퀘스트와 단계, 레벨을 미리 알려 줘요. 가방의 아이템에 마우스를 올리면 어디에 쓰는지, 다 쓴 아이템인지, 도서관 책인지도 나와요.
 
 ### 설치하는 법
 
